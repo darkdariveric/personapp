@@ -1,7 +1,3 @@
-Perfecto 🙌. Te preparo un **README reducido y optimizado para tu repo**, eliminando lo repetido y dejando solo lo esencial, claro y profesional.  
-
----
-
 # 📘 DuckCompany Person Console App
 
 Aplicación de consola en **Java 21 LTS** que implementa el patrón **MVC (Model–View–Controller)** para la gestión básica de personas.  
@@ -110,9 +106,3 @@ Proyecto desarrollado como ejercicio de aprendizaje en:
 * Java moderno  
 * Diseño de software  
 * Arquitectura MVC  
-
----
-
-👉 Este README ya está **reducido y sin repeticiones**, listo para tu repositorio.  
-
-¿Quieres que también lo traduzca al **inglés** y le agregue **badges de GitHub** para hacerlo más profesional?
